@@ -1,0 +1,21 @@
+﻿Test Case ID,Module,Title,Steps,Expected Result,Status,Actual Result,Priority
+TC-001,Login,Verify login with valid credentials,Open SauceDemo login page; enter standard_user and secret_sauce; click Login,User is redirected to the inventory page,Not Run,,High
+TC-002,Login,Verify login with an invalid password,Enter standard_user and an invalid password; click Login,An appropriate authentication error is displayed; user remains on login page,Not Run,,High
+TC-003,Login,Verify login with an invalid username,Enter an invalid username and secret_sauce; click Login,An appropriate authentication error is displayed; user remains on login page,Not Run,,High
+TC-004,Login,Verify login with empty fields,Leave username and password empty; click Login,Required-field validation message is displayed,Not Run,,High
+TC-005,Login,Verify login with empty password,Enter standard_user; leave password empty; click Login,Password validation message is displayed,Not Run,,High
+TC-006,Login,Verify locked-out user handling,Enter locked_out_user and secret_sauce; click Login,Access is denied and a clear locked-out message is displayed,Not Run,,High
+TC-007,Inventory,Verify inventory page content after login,Log in with standard_user; inspect inventory page,"Product list, product names, prices, images, and controls are displayed",Not Run,,High
+TC-008,Inventory,Verify product details navigation,Click a product name from the inventory page,The corresponding product details page opens with matching product information,Not Run,,Medium
+TC-009,Inventory,Verify product image navigation,Click a product image,The corresponding product details page opens,Not Run,,Low
+TC-010,Sorting,Verify sorting by name A to Z,Select Name (A to Z) from the sort control,Products are displayed in ascending alphabetical order,Not Run,,Medium
+TC-011,Sorting,Verify sorting by name Z to A,Select Name (Z to A) from the sort control,Products are displayed in descending alphabetical order,Not Run,,Medium
+TC-012,Sorting,Verify sorting by price low to high,Select Price (low to high),Products are displayed from lowest to highest price,Not Run,,Medium
+TC-013,Sorting,Verify sorting by price high to low,Select Price (high to low),Products are displayed from highest to lowest price,Not Run,,Medium
+TC-014,Cart,Verify adding one product to the cart,Click Add to cart for one product,Cart badge increases and the product is available in the cart,Not Run,,High
+TC-015,Cart,Verify removing a product from the inventory page,Add a product; click Remove,Product is removed and cart badge is updated,Not Run,,High
+TC-016,Cart,Verify cart contents,Add two different products; open the cart,"Both selected products, quantities, and prices are displayed correctly",Not Run,,High
+TC-017,Checkout,Verify checkout cannot proceed with an empty cart,Open the cart without adding products; click Checkout,Application handles the empty-cart checkout flow consistently and does not create an order,Not Run,,Medium
+TC-018,Checkout,Verify required checkout fields,Add a product; proceed to checkout; leave required fields empty; continue,Validation message is displayed and user cannot proceed,Not Run,,High
+TC-019,Checkout,Verify checkout with valid customer information,"Add a product; enter first name, last name, and postal code; continue",Overview page displays the selected item and order summary,Not Run,,High
+TC-020,Checkout,Verify order completion,Complete checkout using valid information; click Finish,Confirmation page displays a successful order message,Not Run,,High
