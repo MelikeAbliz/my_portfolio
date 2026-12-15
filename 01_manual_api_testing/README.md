@@ -1,31 +1,34 @@
-# QA Portfolio – Manual & API Testing
+# Manual Testing & API Testing Portfolio
 
 **Role:** Junior QA Tester  
-**Project type:** Practice portfolio project  
-**Focus:** Manual testing, test case design, bug reporting, REST API testing, Postman
+**Project Type:** Practice Portfolio Project  
+**Focus:** Manual Testing, Test Case Design, Bug Reporting, REST API Testing, Postman
 
-## Project overview
+## Project Overview
 
-This repository demonstrates foundational software testing skills through:
+This project demonstrates practical software testing skills through manual testing documentation and API testing.
+
+The project includes:
+
 - 20 manual test cases for the SauceDemo demo web application.
-- 5 **illustrative / practice** bug reports showing how defects should be documented.
+- 5 illustrative bug reports for practicing defect documentation.
 - A Postman collection for testing the JSONPlaceholder REST API.
 
-> **Important:** The bug reports in this repository are examples for learning documentation standards. They are not claims that these defects were observed in the live SauceDemo application. Execute the relevant tests and replace example findings with verified observations before presenting them as actual defects.
+**Important:** The bug reports are practice examples and do not represent verified defects found in the live application.
 
-## Applications and tools
+## Applications and Tools
 
-| Item | Purpose |
+| Application / Tool | Purpose |
 |---|---|
-| SauceDemo – https://www.saucedemo.com/ | Manual web testing practice |
-| JSONPlaceholder – https://jsonplaceholder.typicode.com/ | REST API testing practice |
+| SauceDemo | Manual web testing practice |
+| JSONPlaceholder | REST API testing practice |
 | Postman | API requests and automated assertions |
 | GitHub | Version control and portfolio presentation |
 
-## Repository structure
+## Project Structure
 
 ```text
-qa-portfolio-manual-api-testing/
+01_manual_api_testing/
 ├── README.md
 ├── manual-testing/
 │   └── test-cases.csv
@@ -38,55 +41,77 @@ qa-portfolio-manual-api-testing/
     └── jsonplaceholder.postman_environment.json
 ```
 
-## Manual testing
+## 1. Manual Testing
 
-The test cases cover:
+The project contains 20 test cases covering:
+
 - Login validation
 - Inventory and product details
-- Sorting
-- Shopping cart
+- Product sorting
+- Shopping cart functionality
 - Checkout form validation
 - Order completion
 
-**Test data for SauceDemo practice:**
-- URL: https://www.saucedemo.com/
+**Test Environment:**
+- Application: https://www.saucedemo.com/
 - Username: `standard_user`
 - Password: `secret_sauce`
 
-These are publicly documented demo credentials. Do not use them on any other website.
+The test cases are documented in CSV format and can be opened using spreadsheet applications or imported into test management tools.
 
-Open `manual-testing/test-cases.csv` with a spreadsheet application or import it into a test management tool.
+**Execution Status:** Test cases are initially marked as Not Run. Actual results and statuses should be updated after executing each test.
 
-### Execution status
+## 2. Bug Reporting
 
-The test cases are a test design deliverable. Their status is set to **Not Run** until you execute them yourself. Update Actual Result and Status based on what you observe.
+The project includes five sample bug reports demonstrating defect documentation practices.
 
-## Bug reporting
+Each example is marked **Example – Not Verified**.
 
-Open `bug-reports/bug-reports.md` for five sample defect reports. They are deliberately marked **Example – Not Verified**. Before describing any issue as a real finding, reproduce it on the application and record the actual browser, environment, steps, and evidence.
+These examples should not be presented as actual application defects unless independently reproduced and supported by evidence.
 
-## API testing with Postman
+## 3. API Testing with Postman
 
-Import these files into Postman:
-1. `api-testing/jsonplaceholder.postman_collection.json`
-2. `api-testing/jsonplaceholder.postman_environment.json`
+The Postman collection tests the JSONPlaceholder REST API.
 
-Select the **JSONPlaceholder – Portfolio** environment and run the collection.
+**HTTP methods covered:**
+- GET
+- POST
+- PUT
+- PATCH
+- DELETE
 
-The collection includes GET, POST, PUT, PATCH, and DELETE examples with assertions for status codes, response fields, and response types.
+The collection includes assertions for HTTP status codes, response fields, and response types.
 
-> JSONPlaceholder is a mock API. Write operations return simulated responses and do not persist data like a production backend.
+**Test Results:**
 
-## Skills demonstrated
+| Metric | Result |
+|---|---:|
+| Passed | 21 |
+| Failed | 0 |
 
-- Manual testing and test design
-- Positive and negative testing
-- Boundary and validation testing
-- Defect documentation
-- REST API methods and HTTP status codes
-- Postman test scripts and assertions
-- Basic test documentation and GitHub project organization
+**Result:** 21 API assertions passed successfully in Postman.
+
+### How to Run
+
+1. Open Postman.
+2. Import the collection and environment JSON files from the `api-testing` folder.
+3. Select the `JSONPlaceholder – Portfolio` environment.
+4. Run the collection.
+
+**Note:** JSONPlaceholder is a mock API. POST, PUT, PATCH, and DELETE operations return simulated responses and do not permanently modify database records.
+
+## Skills Demonstrated
+
+- Manual Testing
+- Test Case Design
+- Positive and Negative Testing
+- Boundary and Validation Testing
+- Bug Reporting and Defect Documentation
+- REST API Testing
+- HTTP Methods and Status Codes
+- Postman Collections and Test Scripts
+- GitHub Project Organization
 
 ## Author
 
-Add your name and professional contact details here if you want to make them public. Never publish passwords, private tokens, or personal documents in this repository.
+GitHub: https://github.com/MelikeAbliz
