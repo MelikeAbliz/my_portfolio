@@ -2,31 +2,54 @@
 
 Welcome to my QA Testing Portfolio!
 
-I am building my skills in Software Quality Assurance and Test Automation through practical projects.
+I am building my skills in **Software Quality Assurance and Test Automation** through practical projects.
+
+My portfolio includes manual testing, API testing, and UI/API automation using Python.
 
 ## Projects
 
 ### 1. Manual Testing & API Testing
-- Manual test cases for the SauceDemo application
-- Bug report examples
-- API testing with Postman
-- JSONPlaceholder API collection
-- API test results: 21 passed, 0 failed
 
-[View Project](./01_manual_api_testing/)
+**Tools:** Manual Testing, Postman, REST API, JSONPlaceholder
 
-### 2. Python & Selenium Test Automation
-- UI automation using Python, Selenium and pytest
-- Page Object Model (POM)
-- Login and logout test scenarios
-- Test execution: 6 passed, 0 failed
+- 20 manual test cases for the SauceDemo application.
+- Bug report examples for testing practice.
+- API testing with Postman.
+- JSONPlaceholder API collection.
 
-[View Project](./02_python_selenium/)
+**API test results:** 21 Passed, 0 Failed.
 
-### 3. Python API Test Automation
-Coming soon.
+[View Manual & API Testing Project](./01_manual_api_testing/)
 
-## Skills
+### 2. UI Test Automation with Python & Selenium
+
+**Tools:** Python, Selenium WebDriver, pytest, Page Object Model
+
+- Automated login and logout scenarios.
+- Positive and negative login test cases.
+- Reusable Page Object Model structure.
+- Pytest fixtures for browser setup.
+
+**Test results:** 6 Passed, 0 Failed.
+
+[View Python Selenium Project](./02_python_selenium/)
+
+### 3. API Test Automation with Python
+
+**Tools:** Python, requests, pytest, REST API
+
+- GET, POST, PUT, and DELETE request testing.
+- HTTP status code validation.
+- JSON response validation.
+- Automated API tests using pytest.
+
+**Test results:** 5 Passed, 0 Failed.
+
+Note: This project uses JSONPlaceholder, a practice API. POST, PUT, and DELETE operations are simulated and are not permanently stored.
+
+[View Python API Automation Project](./03_python_api_automation/)
+
+## Technical Skills
 
 - Manual Testing
 - Test Case Design
@@ -34,10 +57,14 @@ Coming soon.
 - API Testing
 - Postman
 - Python
-- Selenium
+- Selenium WebDriver
 - pytest
 - SQL
 - Jira
+
+## About Me
+
+I am developing my skills in software testing and test automation through hands-on projects. I am interested in remote QA Tester and Junior QA Automation opportunities.
 
 ## Contact
 
