@@ -1,57 +1,36 @@
-# Python + Selenium + pytest Login Automation
+# Python UI Test Automation with Selenium and pytest
 
-A beginner-friendly UI automation project for the SauceDemo demo website.
+## Project Overview
 
-## What this project tests
-- Successful login with a valid account
-- Login rejection with an invalid password
-- Login rejection for a locked-out account
-- Validation when the username is empty
-- Validation when the password is empty
-- Successful logout
+This project demonstrates UI test automation using Python, Selenium WebDriver, and pytest.
 
-## Tech stack
-- Python 3.10+
-- Selenium 4
+The tests are performed on [SauceDemo](https://www.saucedemo.com/), a public demo e-commerce application.
+
+The project uses the **Page Object Model (POM)** design pattern to improve test organization and maintainability.
+
+## Test Scenarios
+
+The project includes six automated test cases:
+
+1. Successful login with valid credentials.
+2. Login rejection with an invalid password.
+3. Login rejection for a locked-out user.
+4. Validation when the username is empty.
+5. Validation when the password is empty.
+6. Successful logout.
+
+## Technologies
+
+- Python 3.11
+- Selenium WebDriver 4
 - pytest
+- Page Object Model (POM)
+- Google Chrome
 
-## Setup (macOS)
+## Project Structure
 
-1. Install Python 3 from https://www.python.org/downloads/ if needed.
-2. Open Terminal and move into this project folder:
-   ```bash
-   cd ~/Downloads/qa-portfolio-python-selenium
-   ```
-   If you extracted it somewhere else, use that folder's path.
-3. Create and activate a virtual environment:
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-4. Install dependencies:
-   ```bash
-   python3 -m pip install -r requirements.txt
-   ```
-5. Run the tests:
-   ```bash
-   pytest -v
-   ```
-
-Selenium 4.6+ uses Selenium Manager to obtain a compatible browser driver automatically in most standard setups. Google Chrome should be installed.
-
-## Demo credentials
-- Standard user: `standard_user`
-- Locked-out user: `locked_out_user`
-- Password: `secret_sauce`
-
-These are public demo credentials for SauceDemo, not real account credentials.
-
-## Expected outcome
-The tests are designed to pass against the demo site when it is available and its UI has not changed. Actual results must be recorded only after running the suite.
-
-## Project structure
 ```text
-qa-portfolio-python-selenium/
+02_python_selenium/
 ├── pages/
 │   ├── __init__.py
 │   └── login_page.py
@@ -64,5 +43,59 @@ qa-portfolio-python-selenium/
 └── README.md
 ```
 
-## Portfolio note
-This is a learning project against a public demo application. It is not evidence of testing a production system. Add a screenshot or a short test-run summary after you execute the tests locally.
+## Setup and Installation (macOS)
+
+1. Navigate to the project directory:
+
+```bash
+cd ~/Downloads/my_portfolio/02_python_selenium
+```
+
+2. Create a virtual environment:
+
+```bash
+python3 -m venv .venv
+```
+
+3. Activate the virtual environment:
+
+```bash
+source .venv/bin/activate
+```
+
+4. Install dependencies:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+5. Run the automated tests:
+
+```bash
+pytest -v
+```
+
+Selenium Manager automatically handles compatible browser driver setup in most standard environments. Google Chrome must be installed.
+
+## Test Results
+
+| Metric | Result |
+|---|---:|
+| Total Tests | 6 |
+| Passed | 6 |
+| Failed | 0 |
+| Execution Time | 32.08 seconds |
+
+**Result: All 6 automated tests passed successfully.**
+
+## Demo Credentials
+
+- Standard user: `standard_user`
+- Locked-out user: `locked_out_user`
+- Password: `secret_sauce`
+
+These are publicly available demo credentials and are not real account credentials.
+
+## Portfolio Note
+
+This is a learning project developed against a public demo application. It demonstrates practical experience with UI test automation, Selenium WebDriver, pytest, and the Page Object Model. It does not represent testing performed on a production system.
